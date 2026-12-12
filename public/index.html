@@ -1,0 +1,43 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дурак Онлайн</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="lobby">
+        <h1>Дурак Онлайн</h1>
+        <input type="text" id="roomInput" placeholder="Введите код комнаты">
+        <button id="joinBtn">Присоединиться</button>
+        <div id="status"></div>
+    </div>
+
+    <div id="game" style="display: none;">
+        <div id="opponentArea">
+            <div id="opponentCards"></div>
+            <div id="opponentInfo">Противник</div>
+        </div>
+
+        <div id="tableArea">
+            <div id="deckInfo"></div>
+            <div id="table"></div>
+            <div id="trumpCard"></div>
+        </div>
+
+        <div id="controls">
+            <button id="takeBtn" style="display: none;">Забрать</button>
+            <button id="passBtn" style="display: none;">Бито</button>
+        </div>
+
+        <div id="playerArea">
+            <div id="playerCards"></div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
